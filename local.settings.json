@@ -1,0 +1,14 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage":          "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME":     "dotnet-isolated",
+
+    "BootstrapServers":             "lkc-1o1jkv.eastus.azure.private.confluent.cloud:9092",
+    "LogicalCluster":               "lkc-1o1jkv",
+    "IdentityPoolId":               "pool-WR5Q9",
+    "Topic":                        "dev.deal.calc.mergerarb.json",
+
+    "AzureManagedIdentityClientId": "<UAMI-client-id>"
+  }
+}
